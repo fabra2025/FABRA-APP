@@ -1,0 +1,100 @@
+/* BusinessSellVehicle.css (based on BusinessRentVehicle.css) */
+
+/* Background container */
+.rent-container {
+  min-height: 100vh;
+  background-color: #001f3f; /* Navy Blue */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* Form box */
+.rent-form {
+  background: transparent;
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+/* Title */
+.rent-title {
+  text-align: center;
+  color: orange;
+  margin-bottom: 25px;
+}
+
+/* Labels */
+.rent-form label {
+  display: block;
+  color: white;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.optional {
+  font-size: 12px;
+  margin-left: 5px;
+  color: #ffcc99;
+}
+
+/* Inputs */
+.rent-form input,
+.rent-form select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid orange;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  margin-bottom: 8px;
+}
+
+/* Horizontal price row */
+.price-row {
+  display: flex;
+  gap: 10px;
+}
+
+.price-row select {
+  width: 120px;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: orange;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+}
+
+/* Image previews (thumbnails) */
+.image-slider {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.image-slider img {
+  height: 100px;
+  width: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 8px;
+  margin-top: 8px;
+  cursor: pointer;
+  border: 2px solid orange;
+}

@@ -1,0 +1,150 @@
+/* src/pages/MyPostedVehicleB.css */
+.mpvl-page {
+  min-height: 100vh;
+  padding: 28px;
+  background: #001f3f; /* navy */
+  color: #eee;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.mpvl-header h1 {
+  color: #ff8c42; /* tangerine/orange */
+  font-size: 28px;
+  margin: 0 0 6px;
+}
+
+.mpvl-sub {
+  color: #cfd8dc;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.mpvl-empty {
+  padding: 40px;
+  text-align: center;
+  color: #c5cdd3;
+}
+
+.mpvl-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.mpvl-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.mpvl-img-wrap {
+  height: 180px;
+  overflow: hidden;
+  background: rgba(0,0,0,0.2);
+}
+
+.mpvl-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display:block;
+}
+
+.mpvl-body {
+  padding: 12px 14px;
+}
+
+.mpvl-title {
+  margin: 0 0 6px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.mpvl-meta {
+  margin: 3px 0;
+  color: #c9d0d6;
+  font-size: 13px;
+}
+
+.mpvl-actions {
+  margin-top: 12px;
+  display:flex;
+  gap: 8px;
+}
+
+.btn-edit,
+.btn-delete {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-edit {
+  background: linear-gradient(90deg, #0b8457, #2a9d6a); /* green-ish */
+  color: white;
+}
+
+.btn-delete {
+  background: linear-gradient(90deg, #ff6a4a, #ff3b1f);
+  color: white;
+}
+
+.mpvl-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.btn-back {
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #17a2b8; /* teal */
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+.mpvl-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.mpvl-actions button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Edit button */
+.mpvl-actions button:first-child {
+  background-color: #ff8c00; /* orange */
+  color: white;
+}
+
+/* Delete button */
+.mpvl-actions button:last-child {
+  background-color: #ff3b3b; /* red */
+  color: white;
+}
+
+/* Back button */
+.mpvl-back-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: white;
+  color: #001f3f;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}

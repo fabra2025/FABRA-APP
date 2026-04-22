@@ -1,0 +1,8 @@
+.vehicle-details {
+  font-family: "Poppins", sans-serif;
+}
+
+.vehicle-details img:hover {
+  transform: scale(1.02);
+  transition: 0.3s ease;
+}

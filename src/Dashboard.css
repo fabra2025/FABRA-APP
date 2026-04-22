@@ -1,0 +1,60 @@
+/* src/pages/Dashboard.css */
+
+.dashboard-container {
+  background-color: #0a1a3c; /* Navy Blue */
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.username {
+  color: orange;
+}
+
+.primary-buttons, .secondary-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+  align-items: center;
+}
+
+.primary-btn {
+  background: linear-gradient(90deg, orange, grey);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}
+
+.secondary-btn {
+  background: linear-gradient(90deg, teal, grey);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  color: white;
+  width: 220px;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  opacity: 0.9;
+}

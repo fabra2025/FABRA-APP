@@ -1,0 +1,122 @@
+/* General background for both Login & SignUp */
+.auth-container {
+  background-color: #001f3f; /* Navy Blue */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Popup card */
+.auth-popup {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Headings */
+.auth-popup h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* Input fields */
+.auth-popup input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Primary buttons (Login / SignUp) */
+.auth-popup button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  background: linear-gradient(90deg, orange, gray); /* Orange → Gray */
+  transition: 0.3s;
+}
+
+.auth-popup button:hover {
+  opacity: 0.85;
+}
+
+/* Terms & conditions text for SignUp */
+.terms {
+  color: #ddd;
+  font-size: 12px;
+  margin-top: 12px;
+  text-align: left;
+}
+.forgot-text {
+  color: #007bff;
+  margin-top: 10px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.forgot-text:hover {
+  color: #0056b3;
+}
+/* src/components/Auth.css */
+.auth-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-container input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 10px;
+  background: teal;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth-container button:hover {
+  background: darkcyan;
+}

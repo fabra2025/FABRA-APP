@@ -1,0 +1,75 @@
+.business-saved-vehicles-container {
+  background-color: #001F3F;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  position: relative; /* for back button positioning */
+}
+
+.vehicle-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  justify-content: center; /* align items to the left instead of center */
+  margin-top: 20px;
+}
+
+.vehicle-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  color: #001F3F;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.vehicle-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.view-btn, .remove-btn {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.view-btn {
+  background-color: #FF6600;
+  color: white;
+}
+
+.remove-btn {
+  background-color: red;
+  color: white;
+}
+
+.back-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.saved-vehicles-title {
+  text-align: center; /* centers the H2 text */
+  color: #FF6600; /* orange */
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+.saved-vehicles-title {
+  text-align: center;
+  color: #FF6600;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
